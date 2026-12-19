@@ -1444,7 +1444,7 @@ private lemma integral_Ioi_h4ED5_neg {tau q t : ℝ}
   linarith
 
 -- Part 6: Connect K(t_c) to ∫ x in Set.Ioi t_c, h4ED5 q x * x ^ (-tau) and finish!
-theorem wishpool_target : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   dsimp only [wishpool_target_prop]
   intro tau q htau5 hq t_c ht_c hK
   rcases eq_or_lt_of_le htau5 with rfl | htau
